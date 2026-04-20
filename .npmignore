@@ -1,0 +1,15 @@
+# Test files
+test/
+*.test.js
+test*.png
+
+# Source maps (kalau ada)
+
+# Development files
+.github/
+.vscode/
+.idea/
+
+# Examples (kalau ada folder examples)
+
+# Documentation (README.md tetap di-include)

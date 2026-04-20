@@ -1,0 +1,37 @@
+{
+  "name": "@nds-stack/qris-utils",
+  "version": "1.0.0",
+  "description": "QRIS utilities - decode, parse, convert, and validate Indonesian QRIS payment codes",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test/basic.test.js"
+  },
+  "keywords": [
+    "qris",
+    "qr-code",
+    "payment",
+    "indonesia",
+    "emvco",
+    "gpn",
+    "qris-dinamis"
+  ],
+  "author": "nds-stack",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nds-stack/qris-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nds-stack/qris-utils/issues"
+  },
+  "homepage": "https://github.com/nds-stack/qris-utils#readme",
+  "dependencies": {
+    "jsqr": "^1.4.0",
+    "jimp": "^1.6.1",
+    "qrcode": "^1.5.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
